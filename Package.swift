@@ -16,7 +16,7 @@ let package = Package(
     ],
     dependencies: [
         // Keep StableDiffusion on the same kernel-aware MLX revision as the app.
-        .package(url: "https://github.com/JamesPriceZV/mlx-swift", revision: "d8608097bb0751297d169427609753cd4934cbb4"),
+        .package(url: "https://github.com/JamesPriceZV/mlx-swift", revision: "f30cdea772bae5b94732a4fcd0b62164e8a1f9ac"),
 
         // Note: used by StableDiffusion library to download weights
         .package(url: "https://github.com/huggingface/swift-huggingface", from: "0.9.0"),
